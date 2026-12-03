@@ -1,0 +1,19 @@
+Evan's GenAI Declaration
+
+I used generative AI for the following purposes:
+
+1. Concept Explanation/Clarification
+e.g. "how does gradient accumulation work, and how does runtime/memory change as it increases?"
+e.g. "In the selective copying task, given a vocabulary size m, are our tokens of interest in range 1-m while the noise tokens are 0?"
+
+2. Error debugging (to diagnose causes)
+e.g. "torch._dynamo.exc.BackendCompilerFailed: backend='inductor' raised: 
+	RuntimeError: Cannot find a working triton installation."
+e.g. "error: Microsoft Visual C++ 14.0 or greater is required. Get it with "Microsoft C++ Build Tools": https://visualstudio.microsoft.com/visual-cpp-build-tools/
+      [end of output]
+
+  note: This error originates from a subprocess, and is likely not a problem with pip.
+  ERROR: Failed building wheel for pybullet"
+
+3. Google AI Overview - mainly library/function related questions
+e.g. torch.stack, torch.nn.ModuleList, matplotlib
