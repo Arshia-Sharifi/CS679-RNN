@@ -1,0 +1,9 @@
+I used an AI assistant with claude and chatgpt specifically at three points in this project.
+
+Mamba failed to import on ROCm because it needs the CUDA-only causal_conv1d. I described the error, and it suggested falling back to plain nn.Conv1d when that extension is missing.
+
+I asked it to explain torch.logcumsumexp and the Mamba constructor's d_state/d_conv/expand arguments, and it pointed me to the relevant documentation.
+
+For the AMD vs NVIDIA study, it suggested detecting the backend via torch.version.hip and writing the benchmark against torch.device so one script runs on both.
+
+Everything else, the core implementation, the tasks, and all reported results is my own work.
